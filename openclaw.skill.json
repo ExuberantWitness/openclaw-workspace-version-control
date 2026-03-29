@@ -1,0 +1,40 @@
+{
+  "name": "workspace-version-control",
+  "version": "1.0.0",
+  "description": "AI agent memory safety system with version control, rollback, and checkpoint management. First version control system designed specifically for AI agents.",
+  "tags": [
+    "version-control",
+    "memory-safety",
+    "ai-agent",
+    "rollback",
+    "checkpoint",
+    "git",
+    "openclaw"
+  ],
+  "author": "ExuberantWitness",
+  "license": "MIT",
+  "repository": "https://github.com/ExuberantWitness/openclaw-workspace-version-control",
+  "keywords": [
+    "AI agent safety",
+    "memory management",
+    "version control",
+    "rollback",
+    "checkpoint",
+    "git automation"
+  ],
+  "engines": {
+    "openclaw": ">=1.0.0"
+  },
+  "install": {
+    "type": "script",
+    "command": "./install.sh"
+  },
+  "triggers": [
+    "version control",
+    "backup",
+    "rollback",
+    "memory safety",
+    "checkpoint",
+    "git"
+  ]
+}
