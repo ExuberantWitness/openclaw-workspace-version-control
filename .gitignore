@@ -1,0 +1,60 @@
+# OpenClaw Workspace Git Ignore
+# 此文件定义哪些内容不应该被版本控制
+
+# === 临时文件 ===
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# === 敏感信息（重要！）===
+# 不要将敏感信息提交到版本控制
+*_secret*.md
+*_private*.md
+*_credential*.md
+credentials/
+secrets/
+.env
+.env.*
+
+# === 工作缓存 ===
+# 临时的计算结果、下载文件等
+cache/
+downloads/
+*.log
+
+# === 大文件 ===
+# 大型数据文件、模型文件等
+*.pth
+*.pt
+*.onnx
+*.h5
+*.pkl
+*.npy
+*.npz
+data/
+models/
+datasets/
+
+# === 工具生成 ===
+# 由工具自动生成，不需要版本控制
+*_generated_*.md
+
+# === 实验性内容 ===
+# 如果有实验分支，可以忽略main分支中的实验文件
+experimental/
+sandbox/
+
+# === 个人笔记（可选）===
+# 如果不想同步个人笔记，取消下面的注释
+# notes/
+# drafts/
+
+# === 系统文件 ===
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
